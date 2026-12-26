@@ -1,0 +1,14 @@
+.env*
+*.key
+*.pem
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+node_modules/
+.netlify/
+*.zip
+*.log
+private-build/
+invite*.txt
+access.mjs

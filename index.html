@@ -1,0 +1,1435 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+<link rel="icon"
+type="image/png"
+sizes="32x32"
+href="images/favicon.png">
+<link rel="icon"
+type="image/svg+xml"
+href="images/favicon.svg">
+<meta name="theme-color" content="#0B302B">
+<link
+rel="preload"
+as="image"
+href="images/hero-mobile.webp"
+media="(max-width: 600px)"
+type="image/webp"
+fetchpriority="high"
+>
+<link
+rel="preload"
+as="image"
+href="images/hero.webp"
+media="(width > 600px)"
+type="image/webp"
+fetchpriority="high"
+>
+<link rel="stylesheet" href="style.css">
+<script src="whatsapp.js" defer></script>
+<script src="script.js" defer></script>
+<!-- KLARVIA SEO -->
+<title>Demo · Gebäudereinigung in Zwickau | KLARVIA</title>
+<meta name="description" content="Büro, Wohnung oder Fenster in Zwickau reinigen lassen. Leistungen vergleichen, Richtpreis online berechnen und ein unverbindliches Angebot anfragen.">
+<meta name="robots" content="noindex,follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="KLARVIA">
+<meta property="og:title" content="Gebäudereinigung in Zwickau | KLARVIA">
+<meta property="og:description" content="Büro, Wohnung oder Fenster in Zwickau reinigen lassen. Leistungen vergleichen, Richtpreis online berechnen und ein unverbindliches Angebot anfragen.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Gebäudereinigung in Zwickau | KLARVIA">
+<meta name="twitter:description" content="Büro, Wohnung oder Fenster in Zwickau reinigen lassen. Leistungen vergleichen, Richtpreis online berechnen und ein unverbindliches Angebot anfragen.">
+
+<!-- /KLARVIA SEO -->
+<link rel="stylesheet" href="demo.css">
+</head>
+<body>
+<div class="demo-strip">Demo · Fiktiver Reinigungsservice · Keine Buchung</div>
+<header class="navbar">
+<div class="container nav-content">
+<a href="#start" class="logo">
+<img class="logo-icon"
+src="images/klarvia.svg"
+alt=""
+width="42"
+height="42">
+KLARVIA
+</a>
+<nav class="nav-links"
+id="navigation"
+aria-label="Hauptnavigation">
+<div class="services-dropdown" id="services-dropdown">
+<button
+type="button"
+class="services-dropdown-toggle"
+id="services-dropdown-toggle"
+aria-expanded="false"
+aria-controls="services-dropdown-menu">
+Leistungen
+<svg
+class="dropdown-chevron"
+width="15"
+height="15"
+viewBox="0 0 24 24"
+fill="none"
+stroke="currentColor"
+stroke-width="2"
+stroke-linecap="round"
+stroke-linejoin="round"
+aria-hidden="true">
+<path d="M6 9l6 6 6-6"/>
+</svg>
+</button>
+<div
+class="services-dropdown-menu"
+id="services-dropdown-menu"
+hidden>
+<div class="dropdown-heading">
+UNSERE LEISTUNGEN
+</div>
+<a href="bueroreinigung.html"
+class="dropdown-service">
+<div class="dropdown-service-icon">
+<svg
+width="25"
+height="25"
+viewBox="0 0 24 24"
+fill="none"
+stroke="currentColor"
+stroke-width="1.6"
+stroke-linecap="round"
+stroke-linejoin="round"
+aria-hidden="true">
+<rect
+x="4" y="2"
+width="16" height="20"
+rx="2"/>
+<path d="M9 22v-4h6v4"/>
+<path d="M8 6h2M14 6h2"/>
+<path d="M8 10h2M14 10h2"/>
+<path d="M8 14h2M14 14h2"/>
+</svg>
+</div>
+<div class="dropdown-service-text">
+<strong>Büroreinigung</strong>
+<small>
+Für gepflegte Arbeitsplätze
+</small>
+</div>
+<span class="dropdown-arrow"
+aria-hidden="true">↗</span>
+</a>
+<a href="haushaltsreinigung.html"
+class="dropdown-service">
+<div class="dropdown-service-icon">
+<svg
+width="25"
+height="25"
+viewBox="0 0 24 24"
+fill="none"
+stroke="currentColor"
+stroke-width="1.6"
+stroke-linecap="round"
+stroke-linejoin="round"
+aria-hidden="true">
+<path d="M3 10L12 3L21 10V21H3Z"/>
+<path d="M9 21V13H15V21"/>
+</svg>
+</div>
+<div class="dropdown-service-text">
+<strong>Haushaltsreinigung</strong>
+<small>
+Für ein sauberes Zuhause
+</small>
+</div>
+<span class="dropdown-arrow"
+aria-hidden="true">↗</span>
+</a>
+<a href="glasreinigung.html"
+class="dropdown-service">
+<div class="dropdown-service-icon">
+<svg
+width="25"
+height="25"
+viewBox="0 0 24 24"
+fill="none"
+stroke="currentColor"
+stroke-width="1.6"
+stroke-linecap="round"
+stroke-linejoin="round"
+aria-hidden="true">
+<rect
+x="3" y="3"
+width="18" height="18"
+rx="2"/>
+<path d="M12 3v18"/>
+<path d="M3 12h18"/>
+<path d="M6 9l3-3"/>
+<path d="M15 18l3-3"/>
+</svg>
+</div>
+<div class="dropdown-service-text">
+<strong>Glasreinigung</strong>
+<small>
+Für streifenfreie Klarheit
+</small>
+</div>
+<span class="dropdown-arrow"
+aria-hidden="true">↗</span>
+</a>
+<a href="#leistungen"
+class="dropdown-all">
+Alle Leistungen ansehen
+<span aria-hidden="true">→</span>
+</a>
+</div>
+</div>
+<a href="#vergleich">
+Vorher & Nachher
+</a>
+<a href="#ueber-uns">
+Über uns
+</a>
+<a href="#preisrechner">
+Preisrechner
+</a>
+<a href="#faq">
+FAQ
+</a>
+<a href="#kontakt">
+Kontakt
+</a>
+</nav>
+<a href="#kontakt" class="btn btn-nav">
+Angebot anfragen ↗
+</a>
+<button class="menu-toggle"
+type="button"
+aria-label="Menü öffnen"
+aria-expanded="false"
+aria-controls="navigation">
+<span></span>
+<span></span>
+<span></span>
+</button>
+</div>
+</header>
+<div class="hero" id="start">
+<picture class="hero-picture">
+<source
+media="(max-width: 600px)"
+srcset="images/hero-mobile.webp"
+type="image/webp"
+>
+<img
+class="hero-background" width="1920" height="819"
+src="images/hero.webp"
+alt=""
+fetchpriority="high"
+loading="eager"
+aria-hidden="true"
+>
+</picture>
+<section class="hero-content container">
+<div class="hero-label">
+<span class="label-line"></span>
+GEBÄUDEREINIGUNG IN ZWICKAU
+</div>
+<h1 class="hero-title">
+Sauberkeit,<br>
+<em>die man spürt<span>.</span></em>
+</h1>
+<p class="hero-description">Gebäudereinigung in Zwickau für Büros, Wohnungen und Häuser.</p>
+<div class="hero-buttons">
+<a href="#kontakt" class="btn btn-primary">
+Kostenloses Angebot
+<span>↗</span>
+</a>
+<a href="#preisrechner" class="btn-secondary">
+Preis berechnen
+<span>↓</span>
+</a>
+</div>
+</section>
+</div>
+<section class="benefits" aria-label="Unsere Vorteile">
+<div class="container benefits-content">
+<div class="benefit-item">
+<svg width="30" height="30"
+viewBox="0 0 24 24"
+fill="none" stroke="currentColor"
+stroke-width="1.7"
+stroke-linecap="round"
+aria-hidden="true">
+<rect x="3" y="5" width="18"
+height="16" rx="3"/>
+<path d="M7 3v4M17 3v4M3 10h18"/>
+</svg>
+<span>Flexible Termine</span>
+</div>
+<div class="benefit-item">
+<svg width="30" height="30"
+viewBox="0 0 24 24"
+fill="none" stroke="currentColor"
+stroke-width="1.7"
+stroke-linecap="round"
+aria-hidden="true">
+<circle cx="9" cy="7" r="4"/>
+<path d="M2 21v-2a7 7 0 0 1 14 0v2"/>
+<path d="M16 3a4 4 0 0 1 0 8"/>
+<path d="M22 21v-2a7 7 0 0 0-5-6"/>
+</svg>
+<span>Feste Ansprechpartner</span>
+</div>
+<div class="benefit-item">
+<svg width="30" height="30"
+viewBox="0 0 24 24"
+fill="none" stroke="currentColor"
+stroke-width="1.7"
+stroke-linejoin="round"
+stroke-linecap="round"
+aria-hidden="true">
+<path d="M12 3 2 8l10 5 10-5-10-5Z"/>
+<path d="M2 12l10 5 10-5"/>
+<path d="M2 16l10 5 10-5"/>
+</svg>
+<span>Transparente Preise</span>
+</div>
+</div>
+</section>
+<main>
+<section class="services" id="leistungen">
+<div class="container">
+<div class="section-label">
+<span></span>
+WAS WIR TUN
+</div>
+<h2 class="section-title">Reinigungsleistungen in Zwickau</h2>
+<div class="services-grid">
+<details class="service-card">
+<summary>
+<span class="service-image">
+<picture>
+<source
+media="(max-width: 600px)"
+srcset="images/office-mobile.webp"
+>
+<img
+src="images/office.webp"
+width="1448"
+height="1086"
+alt="Modernes Büro mit Konferenztisch"
+loading="lazy"
+decoding="async"
+>
+</picture>
+</span>
+<span class="service-heading">
+Büroreinigung
+<span class="service-arrow"
+aria-hidden="true">↗</span>
+</span>
+</summary>
+<div class="service-details">
+<p>
+Saubere Arbeitsplätze für ein angenehmes
+und produktives Arbeitsumfeld.
+</p>
+<ul>
+<li>Reinigung der Arbeitsflächen</li>
+<li>Staubsaugen und Bodenpflege</li>
+<li>Sanitär- und Küchenreinigung</li>
+<li>Entleerung der Papierkörbe</li>
+</ul>
+<a href="bueroreinigung.html" class="service-more">
+Mehr zur Büroreinigung
+<span>↗</span>
+</a>
+</div>
+</details>
+<details class="service-card">
+<summary>
+<span class="service-image">
+<picture>
+<source
+media="(max-width: 600px)"
+srcset="images/home-mobile.webp"
+>
+<img
+src="images/home.webp"
+width="1448"
+height="1086"
+alt="Saubere und moderne Küche mit Tageslicht"
+loading="lazy"
+decoding="async"
+>
+</picture>
+</span>
+<span class="service-heading">
+Haushaltsreinigung
+<span class="service-arrow"
+aria-hidden="true">↗</span>
+</span>
+</summary>
+<div class="service-details">
+<p>
+Mehr Zeit für das, was Ihnen wichtig ist.
+Wir kümmern uns um Ihr Zuhause.
+</p>
+<ul>
+<li>Reinigung der Wohnräume</li>
+<li>Küchen- und Badreinigung</li>
+<li>Staubwischen und Staubsaugen</li>
+<li>Gründliche Bodenpflege</li>
+</ul>
+<a href="haushaltsreinigung.html" class="service-more">
+Mehr zur Haushaltsreinigung
+<span>↗</span>
+</a>
+</div>
+</details>
+<details class="service-card">
+<summary>
+<span class="service-image">
+<picture>
+<source
+media="(max-width: 600px)"
+srcset="images/glass-mobile.webp"
+>
+<img
+src="images/glass.webp"
+width="1448"
+height="1086"
+alt="Professionelle Fensterreinigung mit einem Abzieher"
+loading="lazy"
+decoding="async"
+>
+</picture>
+</span>
+<span class="service-heading">
+Glasreinigung
+<span class="service-arrow"
+aria-hidden="true">↗</span>
+</span>
+</summary>
+<div class="service-details">
+<p>
+Klare Sicht und streifenfreie Glasflächen
+für Ihr Zuhause oder Unternehmen.
+</p>
+<ul>
+<li>Fensterreinigung innen und außen</li>
+<li>Rahmen und Fensterbänke</li>
+<li>Schaufensterreinigung</li>
+<li>Glastüren und Trennwände</li>
+</ul>
+<a href="glasreinigung.html" class="service-more">
+Mehr zur Glasreinigung
+<span>↗</span>
+</a>
+</div>
+</details>
+</div>
+</div>
+</section>
+<section class="comparison" id="vergleich">
+<div class="container comparison-layout">
+<div class="comparison-content">
+<div class="section-label">
+<span></span>
+VORHER & NACHHER
+</div>
+<h2 class="section-title">
+Der Unterschied<br>
+<em>im Detail.</em>
+</h2>
+<p class="comparison-description">Bewegen Sie den Regler und vergleichen Sie die Armatur vor und nach der Reinigung.</p>
+<p class="comparison-hint">
+↔ Regler bewegen und vergleichen
+</p>
+</div>
+<div class="comparison-visual">
+<div class="comparison-slider"
+id="comparison-slider">
+<div class="comparison-layer after-layer">
+<img src="images/after.webp" width="1536" height="1024"
+alt="Sauberer Wasserhahn"
+loading="lazy"
+draggable="false"
+decoding="async">
+<span class="comparison-badge badge-after">
+Nachher
+</span>
+</div>
+<div class="comparison-layer before-layer">
+<img src="images/before.webp" width="1536" height="1024"
+alt="Wasserhahn mit Kalkablagerungen"
+loading="lazy"
+draggable="false"
+decoding="async">
+<span class="comparison-badge badge-before">
+Vorher
+</span>
+</div>
+<div class="comparison-divider"
+aria-hidden="true">
+<div class="comparison-handle">
+<svg width="26" height="26"
+viewBox="0 0 24 24"
+fill="none"
+stroke="currentColor"
+stroke-width="1.8"
+stroke-linecap="round"
+stroke-linejoin="round">
+<path d="M8 7L3 12L8 17"/>
+<path d="M16 7L21 12L16 17"/>
+</svg>
+</div>
+</div>
+<input type="range"
+min="0"
+max="100"
+value="50"
+class="comparison-range"
+id="comparison-range"
+aria-label="Vorher-Nachher-Vergleich">
+</div>
+<small class="comparison-note">
+KI-generierte Beispielbilder zur Veranschaulichung.
+</small>
+</div>
+</div>
+</section>
+<section class="about" id="ueber-uns">
+<div class="container about-layout">
+<div class="about-heading">
+<div class="section-label">
+<span></span>
+ÜBER KLARVIA
+</div>
+<h2 class="section-title">
+Sauberkeit ist
+<em>Vertrauenssache.</em>
+</h2>
+</div>
+<figure class="about-visual">
+<div class="about-image">
+<img src="images/about.webp"
+alt="Reinigungskraft bei der Küchenreinigung"
+loading="lazy"
+width="1254"
+height="1254"
+decoding="async">
+<div class="about-badge">
+<img class="about-star"
+src="images/klarvia.svg"
+alt="KLARVIA Logo"
+width="44"
+height="44">
+<div class="about-badge-text">
+<strong>KLARVIA</strong>
+<span>Gebäudereinigung</span>
+</div>
+</div>
+</div>
+<figcaption class="about-note">
+KI-generiertes Symbolbild
+</figcaption>
+</figure>
+<div class="about-content">
+<p class="about-description">
+Wer uns seine Räume anvertraut, soll sich
+auf uns verlassen können. Deshalb nehmen
+wir uns Zeit für Ihre Wünsche und stimmen
+jede Reinigung individuell mit Ihnen ab.
+</p>
+<p class="about-description">
+Ob Zuhause, im Büro oder in Ihren
+Geschäftsräumen – für uns zählt jedes Detail.
+</p>
+<div class="about-features">
+<div class="about-feature">
+<div class="about-icon">
+<svg width="25" height="25"
+viewBox="0 0 24 24"
+fill="none"
+stroke="currentColor"
+stroke-width="1.7"
+stroke-linecap="round"
+stroke-linejoin="round"
+aria-hidden="true">
+<path d="M12 22s8-4 8-11V5
+l-8-3-8 3v6c0 7 8 11 8 11z"/>
+<path d="M9 12l2 2 4-4"/>
+</svg>
+</div>
+<div>
+<h3>Sorgfalt & Diskretion</h3>
+<p>
+Respektvoller Umgang mit Ihren
+Räumen und Ihrem Eigentum.
+</p>
+</div>
+</div>
+<div class="about-feature">
+<div class="about-icon">
+<svg width="25" height="25"
+viewBox="0 0 24 24"
+fill="none"
+stroke="currentColor"
+stroke-width="1.7"
+stroke-linecap="round"
+stroke-linejoin="round"
+aria-hidden="true">
+<circle cx="12" cy="12" r="9"/>
+<path d="M12 7v5l3 2"/>
+</svg>
+</div>
+<div>
+<h3>Flexible Planung</h3>
+<p>
+Reinigungstermine, die zu Ihrem
+Alltag passen.
+</p>
+</div>
+</div>
+<div class="about-feature">
+<div class="about-icon">
+<svg width="25" height="25"
+viewBox="0 0 24 24"
+fill="none"
+stroke="currentColor"
+stroke-width="1.7"
+stroke-linecap="round"
+stroke-linejoin="round"
+aria-hidden="true">
+<path d="M21 11.5a8.5 8.5 0 0 1
+-8.5 8.5H4l1.5-4A8.5
+8.5 0 1 1 21 11.5Z"/>
+<path d="M9 10h7M9 14h4"/>
+</svg>
+</div>
+<div>
+<h3>Persönlicher Kontakt</h3>
+<p>
+Direkte Kommunikation und klare
+Absprachen von Anfang an.
+</p>
+</div>
+</div>
+</div>
+<a href="#kontakt" class="btn about-button">
+Kontakt aufnehmen
+<span>↗</span>
+</a>
+</div>
+</div>
+</section>
+<section class="calculator" id="preisrechner">
+<div class="container">
+<div class="section-label">
+<span></span>
+PREISRECHNER
+</div>
+<h2 class="section-title">
+Was kostet Ihre Reinigung?
+</h2>
+<p class="calculator-intro">
+Berechnen Sie Ihren individuellen Richtpreis
+in wenigen Sekunden. Kostenlos und unverbindlich.
+</p>
+<div class="calculator-layout">
+<div class="calculator-settings">
+<fieldset class="calc-group">
+<legend>
+<span class="calc-number">01</span>
+Was möchten Sie reinigen lassen?
+</legend>
+<div class="property-options">
+<label class="property-option">
+<input type="radio"
+name="property"
+value="apartment"
+checked>
+<span class="property-box">
+<svg width="32" height="32"
+viewBox="0 0 24 24"
+fill="none"
+stroke="currentColor"
+stroke-width="1.5"
+stroke-linecap="round"
+stroke-linejoin="round">
+<rect x="4" y="3"
+width="16" height="18"
+rx="2"/>
+<path d="M8 7h2M14 7h2
+M8 11h2M14 11h2
+M10 21v-6h4v6"/>
+</svg>
+Wohnung
+</span>
+</label>
+<label class="property-option">
+<input type="radio"
+name="property"
+value="house">
+<span class="property-box">
+<svg width="32" height="32"
+viewBox="0 0 24 24"
+fill="none"
+stroke="currentColor"
+stroke-width="1.5"
+stroke-linecap="round"
+stroke-linejoin="round">
+<path d="M3 10L12 3L21 10
+V21H3Z"/>
+<path d="M9 21V13H15V21"/>
+</svg>
+Haus
+</span>
+</label>
+<label class="property-option">
+<input type="radio"
+name="property"
+value="office">
+<span class="property-box">
+<svg width="32" height="32"
+viewBox="0 0 24 24"
+fill="none"
+stroke="currentColor"
+stroke-width="1.5"
+stroke-linecap="round"
+stroke-linejoin="round">
+<rect x="3" y="2"
+width="12" height="20"
+rx="1"/>
+<path d="M15 8H21V22H15
+M7 6H11M7 10H11
+M7 14H11M7 18H11"/>
+</svg>
+Büro
+</span>
+</label>
+</div>
+</fieldset>
+<div class="calc-group">
+<div class="area-header">
+<label for="area-range"
+class="calc-label">
+<span class="calc-number">02</span>
+Fläche
+</label>
+<output id="area-value"
+for="area-range">
+80 m²
+</output>
+</div>
+<input type="range"
+id="area-range"
+min="20"
+max="500"
+step="5"
+value="80">
+<div class="range-limits">
+<span>20 m²</span>
+<span>500 m²</span>
+</div>
+</div>
+<div class="calc-group">
+<label class="calc-label"
+for="frequency">
+<span class="calc-number">03</span>
+Wie oft benötigen Sie uns?
+</label>
+<select id="frequency">
+<option value="once">
+Einmalig
+</option>
+<option value="weekly">
+Wöchentlich
+</option>
+<option value="biweekly">
+Alle zwei Wochen
+</option>
+<option value="monthly">
+Monatlich
+</option>
+</select>
+</div>
+<fieldset class="calc-group">
+<legend>
+<span class="calc-number">04</span>
+Zusatzleistungen
+</legend>
+<div class="extra-options">
+<label class="extra-option">
+<input type="checkbox"
+name="extra"
+value="windows">
+<span>
+Fensterreinigung
+(bis zu 5 Fenster)
+</span>
+<strong id="extra-price-windows">
++35 €
+</strong>
+</label>
+<label class="extra-option">
+<input type="checkbox"
+name="extra"
+value="oven">
+<span>
+Backofenreinigung
+</span>
+<strong id="extra-price-oven">
++20 €
+</strong>
+</label>
+<label class="extra-option">
+<input type="checkbox"
+name="extra"
+value="fridge">
+<span>
+Kühlschrankreinigung
+</span>
+<strong id="extra-price-fridge">
++15 €
+</strong>
+</label>
+</div>
+</fieldset>
+</div>
+<aside class="calculator-result">
+<div class="result-top">
+<span class="result-icon">✦</span>
+<span>IHR RICHTPREIS</span>
+</div>
+<div class="result-price"
+aria-live="polite">
+<span id="total-price">—</span>
+</div>
+<p class="result-period">
+pro Reinigung
+</p>
+<div class="result-divider"></div>
+<div class="result-details">
+<div class="result-row">
+<span>Objekt</span>
+<strong id="result-property">
+Wohnung
+</strong>
+</div>
+<div class="result-row">
+<span>Fläche</span>
+<strong id="result-area">
+80 m²
+</strong>
+</div>
+<div class="result-row">
+<span>Häufigkeit</span>
+<strong id="result-frequency">
+Einmalig
+</strong>
+</div>
+<div class="result-row">
+<span>Grundpreis</span>
+<strong id="result-base">
+—
+</strong>
+</div>
+<div class="result-row">
+<span>Zusatzleistungen</span>
+<strong id="result-extras">
+0 €
+</strong>
+</div>
+<div class="result-row result-discount"
+id="discount-row"
+hidden>
+<span>Ihr Rabatt</span>
+<strong id="result-discount">
+−0 €
+</strong>
+</div>
+</div>
+<div class="result-divider"></div>
+<a href="#kontakt"
+class="btn result-button"
+id="calculator-contact">
+Angebot anfordern
+<span>↗</span>
+</a>
+<p class="result-note">
+Unverbindlicher Richtpreis.
+Der endgültige Preis hängt vom
+tatsächlichen Reinigungsaufwand ab.
+</p>
+<p class="result-note">
+Demo-Rechner mit Beispielpreisen.
+</p>
+</aside>
+</div>
+</div>
+</section>
+<section class="faq" id="faq">
+<div class="container faq-layout">
+<div class="faq-intro">
+<div class="section-label">
+<span></span>
+FAQ
+</div>
+<h2 class="section-title">
+Häufig gestellte
+<em>Fragen.</em>
+</h2>
+<p class="faq-description">
+Hier finden Sie Antworten auf die
+wichtigsten Fragen rund um unsere
+Reinigungsleistungen.
+</p>
+<div class="faq-contact">
+<div class="faq-contact-icon">
+<svg width="26" height="26"
+viewBox="0 0 24 24"
+fill="none"
+stroke="currentColor"
+stroke-width="1.7"
+stroke-linecap="round"
+stroke-linejoin="round"
+aria-hidden="true">
+<path d="M21 15a4 4 0 0 1-4 4H8
+l-5 3V7a4 4 0 0 1 4-4h10
+a4 4 0 0 1 4 4z"/>
+<path d="M8 9h8M8 13h5"/>
+</svg>
+</div>
+<div>
+<h3>Noch Fragen?</h3>
+<a href="#kontakt">
+Schreiben Sie uns ↗
+</a>
+</div>
+</div>
+</div>
+<div class="faq-list">
+<details class="faq-item"
+name="klarvia-faq" open>
+<summary>
+<span>Was kostet eine Reinigung?</span>
+<span class="faq-icon"
+aria-hidden="true"></span>
+</summary>
+<div class="faq-answer">
+<p>
+Die Kosten hängen von der Fläche,
+der Art der Reinigung und den
+gewünschten Zusatzleistungen ab.
+Mit unserem kostenlosen Preisrechner
+erhalten Sie eine erste unverbindliche
+Einschätzung.
+</p>
+<a href="#preisrechner">
+Preis berechnen ↗
+</a>
+</div>
+</details>
+<details class="faq-item"
+name="klarvia-faq">
+<summary>
+<span>
+Welche Reinigungsleistungen bieten Sie an?
+</span>
+<span class="faq-icon"
+aria-hidden="true"></span>
+</summary>
+<div class="faq-answer">
+<p>
+Wir bieten Büroreinigung,
+Haushaltsreinigung und Glasreinigung an.
+Zusätzliche Leistungen stimmen wir
+individuell mit Ihnen ab.
+</p>
+<a href="#leistungen">
+Leistungen entdecken ↗
+</a>
+</div>
+</details>
+<details class="faq-item"
+name="klarvia-faq">
+<summary>
+<span>
+Muss ich während der Reinigung
+zu Hause sein?
+</span>
+<span class="faq-icon"
+aria-hidden="true"></span>
+</summary>
+<div class="faq-answer">
+<p>
+Ihre Anwesenheit ist nicht zwingend
+erforderlich. Den Zugang zu Ihren
+Räumlichkeiten und mögliche
+Besonderheiten besprechen wir
+vorab persönlich mit Ihnen.
+</p>
+</div>
+</details>
+<details class="faq-item"
+name="klarvia-faq">
+<summary>
+<span>
+Bringen Sie eigene Reinigungsmittel mit?
+</span>
+<span class="faq-icon"
+aria-hidden="true"></span>
+</summary>
+<div class="faq-answer">
+<p>
+Welche Reinigungsmittel und Geräte
+benötigt werden und wer diese
+bereitstellt, klären wir vor dem
+Termin. Besondere Wünsche können Sie
+uns bei Ihrer Anfrage mitteilen.
+</p>
+</div>
+</details>
+<details class="faq-item"
+name="klarvia-faq">
+<summary>
+<span>
+Kann ich regelmäßige Reinigungen buchen?
+</span>
+<span class="faq-icon"
+aria-hidden="true"></span>
+</summary>
+<div class="faq-answer">
+<p>
+Ja, Sie können zwischen einer einmaligen,
+wöchentlichen, zweiwöchentlichen oder
+monatlichen Reinigung wählen.
+Die genauen Termine vereinbaren wir
+gemeinsam mit Ihnen.
+</p>
+</div>
+</details>
+<details class="faq-item"
+name="klarvia-faq">
+<summary>
+<span>
+In welchen Regionen sind Sie tätig?
+</span>
+<span class="faq-icon"
+aria-hidden="true"></span>
+</summary>
+<div class="faq-answer">
+<p>
+Unser Einsatzgebiet umfasst Zwickau
+und Umgebung. Für Anfragen außerhalb
+dieser Region prüfen wir gerne
+die Verfügbarkeit für Ihren Standort.
+</p>
+</div>
+</details>
+<details class="faq-item"
+name="klarvia-faq">
+<summary>
+<span>
+Wie vereinbare ich einen Termin?
+</span>
+<span class="faq-icon"
+aria-hidden="true"></span>
+</summary>
+<div class="faq-answer">
+<p>
+Nutzen Sie einfach unser Kontaktformular
+und teilen Sie uns Ihre Wünsche mit.
+Anschließend besprechen wir gemeinsam
+die Details und einen passenden Termin.
+</p>
+<a href="#kontakt">
+Termin anfragen ↗
+</a>
+</div>
+</details>
+</div>
+</div>
+</section>
+<section class="contact" id="kontakt">
+<div class="container contact-layout">
+<div class="contact-intro">
+<div class="section-label">
+<span></span>
+KONTAKT
+</div>
+<h2 class="section-title">
+Bereit für ein
+<em>sauberes Zuhause?</em>
+</h2>
+<p class="contact-description">
+Erzählen Sie uns von Ihren Wünschen.
+Wir erstellen Ihnen ein individuelles
+und unverbindliches Angebot.
+</p>
+<div class="contact-benefits">
+<div class="contact-benefit">
+<span aria-hidden="true">✓</span>
+Kostenloses Angebot
+</div>
+<div class="contact-benefit">
+<span aria-hidden="true">✓</span>
+Unverbindliche Anfrage
+</div>
+<div class="contact-benefit">
+<span aria-hidden="true">✓</span>
+Persönliche Beratung
+</div>
+</div>
+<div class="booking-summary"
+id="booking-summary"
+hidden>
+<div class="booking-summary-header">
+<h3>Ihre Berechnung</h3>
+<a href="#preisrechner">
+Ändern ↗
+</a>
+</div>
+<div class="booking-summary-row">
+<span>Objekt</span>
+<strong id="booking-property">
+—
+</strong>
+</div>
+<div class="booking-summary-row">
+<span>Fläche</span>
+<strong id="booking-area">
+—
+</strong>
+</div>
+<div class="booking-summary-row">
+<span>Häufigkeit</span>
+<strong id="booking-frequency">
+—
+</strong>
+</div>
+<div class="booking-summary-row">
+<span>Zusatzleistungen</span>
+<strong id="booking-extras">
+—
+</strong>
+</div>
+<div class="booking-summary-total">
+<span>Richtpreis pro Reinigung</span>
+<strong id="booking-total">
+—
+</strong>
+</div>
+<button type="button"
+id="remove-calculation">
+Berechnung entfernen
+</button>
+</div>
+</div>
+<div class="contact-card">
+<div class="contact-card-header">
+<span class="contact-star"
+aria-hidden="true">✦</span>
+<h3>Anfrage testen</h3>
+<p>
+Beispieldaten sind vorgegeben. Wählen Sie eine Leistung und bei Bedarf ein Datum. Es wird nichts versendet.
+</p>
+</div>
+<form autocomplete="off" id="contact-form"
+class="contact-form"
+
+>
+<section id="glass-booking" class="glass-booking" hidden aria-labelledby="glass-summary-title">
+<div class="glass-booking-header">
+<div>
+<span class="glass-booking-label">✦ IHRE BERECHNUNG</span>
+<h3 id="glass-summary-title">Glasreinigung</h3>
+</div>
+<button type="button" class="glass-booking-remove" id="remove-glass-booking"
+aria-label="Berechnung entfernen">×</button>
+</div>
+<div class="glass-booking-details" id="glass-booking-details"></div>
+<div class="glass-booking-total">
+<span>Geschätzter Preis</span>
+<strong id="glass-booking-price"></strong>
+</div>
+<p class="glass-booking-note">Unverbindlicher Richtpreis pro Reinigung.</p>
+</section>
+<div class="form-row">
+<div class="form-group">
+<label for="first-name">
+Vorname *
+</label>
+<input type="text"
+id="first-name" readonly value="Max"
+
+placeholder="Max"
+
+maxlength="80"
+required>
+</div>
+<div class="form-group">
+<label for="last-name">
+Nachname *
+</label>
+<input type="text"
+id="last-name" readonly value="Mustermann"
+
+placeholder="Mustermann"
+
+maxlength="80"
+required>
+</div>
+</div>
+<div class="form-group">
+<label for="contact-email">
+E-Mail-Adresse *
+</label>
+<input type="email"
+id="contact-email" readonly value="max@example.com"
+
+placeholder="max@beispiel.de"
+
+maxlength="254"
+required>
+</div>
+<div class="form-row">
+<div class="form-group">
+<label for="contact-phone">
+Telefonnummer
+</label>
+<input type="tel"
+id="contact-phone" readonly value=""
+
+placeholder="Keine Angabe"
+
+maxlength="30">
+</div>
+<div class="form-group">
+<label for="contact-zip">
+Postleitzahl *
+</label>
+<input type="text"
+id="contact-zip" readonly value="08056"
+
+placeholder="08056"
+
+inputmode="numeric"
+pattern="[0-9]{5}"
+maxlength="5"
+title="Bitte geben Sie eine fünfstellige Postleitzahl ein."
+required>
+</div>
+</div>
+<div class="form-group">
+<label for="contact-service">
+Gewünschte Leistung *
+</label>
+<select id="contact-service"
+
+required>
+<option value="">
+Leistung auswählen
+</option>
+<option value="household">
+Haushaltsreinigung
+</option>
+<option value="office">
+Büroreinigung
+</option>
+<option value="glass">
+Glasreinigung
+</option>
+<option value="other">
+Sonstige Anfrage
+</option>
+</select>
+</div>
+<div class="form-group">
+<label for="contact-date">
+Wunschtermin
+</label>
+<input type="date"
+id="contact-date"
+>
+</div>
+<div class="form-group">
+<label for="contact-message">
+Ihre Nachricht
+</label>
+<textarea readonly
+id="contact-message"
+
+rows="5"
+maxlength="1500"
+placeholder="Erzählen Sie uns mehr über Ihre Wünsche...">Bitte senden Sie mir ein unverbindliches Angebot.</textarea>
+<div class="character-counter">
+<span id="message-count">0</span>
+/ 1500
+</div>
+</div>
+<input type="hidden"
+id="calculation-data"
+
+value="">
+<div hidden>
+<label for="contact-website">
+Dieses Feld bitte leer lassen
+</label>
+<input type="text"
+id="contact-website"
+
+tabindex="-1"
+>
+</div>
+<p class="form-required-note">
+* Pflichtfelder
+</p>
+<p class="form-privacy">
+Informationen zur Verarbeitung Ihrer
+Daten finden Sie in unserer
+<a href="datenschutz.html">
+Datenschutzerklärung.
+</a>
+</p>
+<button type="submit"
+class="btn contact-submit"
+id="contact-submit"
+disabled>
+<span class="submit-text">
+Vorschau anzeigen
+</span>
+<span class="submit-arrow"
+aria-hidden="true">
+↗
+</span>
+</button>
+<div class="form-status"
+id="form-status"
+aria-live="polite">
+Bitte aktivieren Sie JavaScript, um die Vorschau zu öffnen.
+</div>
+</form>
+</div>
+</div>
+</section>
+</main>
+<footer class="footer">
+<div class="container">
+<div class="footer-grid">
+<div class="footer-brand">
+<a href="#start" class="logo">
+<img class="logo-icon"
+src="images/klarvia.svg"
+alt="KLARVIA Logo"
+width="42"
+height="42">
+KLARVIA
+</a>
+<p>
+Professionelle Gebäudereinigung
+für Privat- und Geschäftskunden
+in Zwickau und Umgebung.
+</p>
+<div class="footer-location">
+<svg width="20"
+height="20"
+viewBox="0 0 24 24"
+fill="none"
+stroke="currentColor"
+stroke-width="1.7"
+stroke-linecap="round"
+stroke-linejoin="round"
+aria-hidden="true">
+<path d="M20 10c0 5-8 12-8
+12S4 15 4 10a8 8 0 1
+1 16 0z"/>
+<circle cx="12" cy="10" r="3"/>
+</svg>
+<span>Zwickau, Sachsen</span>
+</div>
+</div>
+<div class="footer-column">
+<h3>Navigation</h3>
+<nav aria-label="Footer Navigation">
+<a href="#start">
+Startseite
+</a>
+<a href="#ueber-uns">
+Über uns
+</a>
+<a href="#preisrechner">
+Preisrechner
+</a>
+<a href="#faq">
+Häufige Fragen
+</a>
+<a href="#kontakt">
+Kontakt
+</a>
+</nav>
+</div>
+<div class="footer-column">
+<h3>Leistungen</h3>
+<nav aria-label="Reinigungsleistungen">
+<a href="bueroreinigung.html">Büroreinigung</a>
+<a href="haushaltsreinigung.html">Haushaltsreinigung</a>
+<a href="glasreinigung.html">Glasreinigung</a>
+</nav>
+</div>
+<div class="footer-column">
+<h3>Kontakt</h3>
+<div class="footer-contact">
+<p>
+Sie haben Fragen oder wünschen
+ein individuelles Angebot?
+</p>
+<a href="#kontakt"
+class="footer-contact-button">
+Kontakt aufnehmen
+<span>↗</span>
+</a>
+</div>
+</div>
+</div>
+<div class="footer-bottom">
+<p class="footer-copyright">
+© <span id="current-year"></span>
+KLARVIA
+</p>
+<div class="footer-legal">
+<a href="impressum.html">
+Impressum
+</a>
+<a href="datenschutz.html">
+Datenschutz
+</a>
+</div>
+<a href="#start"
+class="back-to-top"
+aria-label="Zurück nach oben">
+<svg width="22"
+height="22"
+viewBox="0 0 24 24"
+fill="none"
+stroke="currentColor"
+stroke-width="1.8"
+stroke-linecap="round"
+stroke-linejoin="round">
+<path d="M12 19V5"/>
+<path d="M5 12L12 5L19 12"/>
+</svg>
+</a>
+</div>
+</div>
+</footer>
+</body>
+</html>

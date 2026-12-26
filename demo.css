@@ -1,0 +1,10 @@
+.demo-strip{background:#baf4d6;color:#082e24;text-align:center;padding:7px 5px;font:600 clamp(10px,2.7vw,13px)/1.5 Manrope,sans-serif;letter-spacing:.025em}
+button.whatsapp-floating{padding:0;border:0;cursor:pointer}
+#contact-form [readonly]{background:#f2f7f4;color:#415c53;cursor:default}
+dialog.demo-dialog{margin:auto;box-sizing:border-box;width:min(92vw,540px);max-height:88vh;max-height:88dvh;overflow:auto;overscroll-behavior:contain;border:0;border-radius:22px;padding:clamp(18px,5vw,36px);background:#fcfffb;color:#092c24;font:500 15px/1.6 Manrope,sans-serif;box-shadow:0 12px 64px #06281d42}
+.demo-dialog::backdrop{background:#041e19ab}
+.demo-dialog h2{font:600 clamp(25px,6vw,36px)/1.15 Cormorant,Georgia,serif;overflow-wrap:anywhere}
+.demo-dialog p{margin:12px 0}
+.demo-dialog pre{font:inherit;font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere;background:#e6f7ee;padding:16px;border-radius:14px;margin:16px 0}
+.demo-dialog button{background:#0b3c30;color:#fff;padding:12px 24px;border:0;border-radius:32px;cursor:pointer;font:inherit}
+.demo-dialog button:focus-visible{outline:3px solid #22765f;outline-offset:3px}
